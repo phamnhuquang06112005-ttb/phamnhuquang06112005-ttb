@@ -22,7 +22,9 @@
 ## 🚀 Dự án gần đây
 
 <!-- PROJECTS:START -->
-_Danh sách này được GitHub Actions tự động cập nhật mỗi ngày._
+| Dự án | Mô tả | Ngôn ngữ | ⭐ | Cập nhật |
+|---|---|---|---|---|
+| [Projectt](https://github.com/phamnhuquang06112005-ttb/Projectt) | — | — | 0 | 12/11/2025 |
 <!-- PROJECTS:END -->
 
 ## 📊 Thống kê
@@ -32,4 +34,4 @@ _Danh sách này được GitHub Actions tự động cập nhật mỗi ngày._
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phamnhuquang06112005-ttb&layout=compact&hide_border=true" />
 </p>
 
-<sub>🕒 Cập nhật lần cuối: <!-- UPDATED:START -->—<!-- UPDATED:END --></sub>
+<sub>🕒 Cập nhật lần cuối: <!-- UPDATED:START -->14:46:12 1/12/2026<!-- UPDATED:END --></sub>
