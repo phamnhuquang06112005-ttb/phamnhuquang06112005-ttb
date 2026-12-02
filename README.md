@@ -25,6 +25,7 @@
 | Dự án | Mô tả | Ngôn ngữ | ⭐ | Cập nhật |
 |---|---|---|---|---|
 | [phamnhuquang06112005-ttb.github.io](https://github.com/phamnhuquang06112005-ttb/phamnhuquang06112005-ttb.github.io) | — | HTML | 0 | 1/12/2026 |
+| [box_iot_MEC](https://github.com/phamnhuquang06112005-ttb/box_iot_MEC) | box sử dụng pzem-004T để đo điện năng tiêu thụ với esp32-2432S028(MEC- viết tắt của Measure Electricity Consumption) | — | 0 | 19/6/2026 |
 | [Projectt](https://github.com/phamnhuquang06112005-ttb/Projectt) | — | — | 0 | 12/11/2025 |
 <!-- PROJECTS:END -->
 
@@ -35,4 +36,4 @@
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phamnhuquang06112005-ttb&layout=compact&hide_border=true" />
 </p>
 
-<sub>🕒 Cập nhật lần cuối: <!-- UPDATED:START -->14:48:04 1/12/2026<!-- UPDATED:END --></sub>
+<sub>🕒 Cập nhật lần cuối: <!-- UPDATED:START -->03:54:48 3/12/2026<!-- UPDATED:END --></sub>
